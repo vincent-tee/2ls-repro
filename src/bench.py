@@ -58,6 +58,18 @@ def main(tag, nq=200):
             lw[c] = logsumexp(V[off[c]:off[c + 1]] @ q / TAU)
         return sample_within(pick(lw), q)
 
+    def h_s2ls_fast(q, m):
+        # same estimator; no SciPy per block, blocks processed in cluster-offset order
+        lw = logn + means @ q / TAU
+        head = np.sort(np.argpartition(-lw, m - 1)[:m])
+        inv = np.float32(1.0 / TAU)
+        for c in head:
+            s = V[off[c]:off[c + 1]] @ q
+            s *= inv
+            mx = s.max()
+            lw[c] = mx + np.log(np.exp(s - mx).sum())
+        return sample_within(pick(lw), q)
+
     def timeit(fn):
         for q in Q[:10]:
             fn(q)
@@ -70,6 +82,7 @@ def main(tag, nq=200):
            "ms_per_query": {"s2ls": timeit(s2ls), "sd2ls": timeit(sd2ls)}}
     for m in [4, 16, 32, 64, 96, 128]:
         res["ms_per_query"][f"h_s2ls_{m}"] = timeit(lambda q: h_s2ls(q, m))
+        res["ms_per_query"][f"h_s2ls_fast_{m}"] = timeit(lambda q: h_s2ls_fast(q, m))
     res["covariance_storage_MB"] = covs.nbytes / 1e6
     print(json.dumps(res, indent=1))
     with open(os.path.join(os.path.dirname(__file__), "..", "results", f"bench_{tag}_t{res['threads']}.json"), "w") as f:

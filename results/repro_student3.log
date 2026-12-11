@@ -1,0 +1,42 @@
+[balanced_student3_s42] data+kmeans 35s
+[balanced_student3_s42] tau=0.05 2ls=47.67  s2ls=46.8  sd2ls=40.39  (79s)
+[balanced_student3_s42] tau=0.1 2ls=23.59  s2ls=23.2  sd2ls=15.19  (119s)
+[balanced_student3_s42] tau=0.2 2ls=10.88  s2ls=10.2  sd2ls=6.857  (162s)
+[balanced_student3_s42] tau=0.05 S=46.8 SD=40.39 H-S m=4:19.8  m=32:6.53  m=96:3.79
+[balanced_student3_s42] tau=0.1 S=23.2 SD=15.19 H-S m=4:10.8  m=32:4.71  m=96:2.71
+[balanced_student3_s42] tau=0.2 S=10.2 SD=6.857 H-S m=4:6.35  m=32:4.56  m=96:3.21
+[balanced_student3_s43] data+kmeans 33s
+[balanced_student3_s43] tau=0.05 2ls=89.87  s2ls=89.29  sd2ls=64.8  (74s)
+[balanced_student3_s43] tau=0.1 2ls=44.8  s2ls=44.18  sd2ls=29.66  (114s)
+[balanced_student3_s43] tau=0.2 2ls=21.66  s2ls=20.84  sd2ls=15.73  (155s)
+[balanced_student3_s43] tau=0.05 S=89.29 SD=64.8 H-S m=4:71.1  m=32:44.4  m=96:34.5
+[balanced_student3_s43] tau=0.1 S=44.18 SD=29.66 H-S m=4:35.1  m=32:24.2  m=96:18.9
+[balanced_student3_s43] tau=0.2 S=20.84 SD=15.73 H-S m=4:17.5  m=32:14.3  m=96:11.7
+[balanced_student3_s44] data+kmeans 29s
+[balanced_student3_s44] tau=0.05 2ls=45.21  s2ls=44.09  sd2ls=40.08  (99s)
+[balanced_student3_s44] tau=0.1 2ls=22.44  s2ls=21.73  sd2ls=14.76  (174s)
+[balanced_student3_s44] tau=0.2 2ls=10.19  s2ls=9.273  sd2ls=6.695  (201s)
+[balanced_student3_s44] tau=0.05 S=44.09 SD=40.08 H-S m=4:20.5  m=32:7.75  m=96:2.96
+[balanced_student3_s44] tau=0.1 S=21.73 SD=14.76 H-S m=4:11.2  m=32:5.25  m=96:2.68
+[balanced_student3_s44] tau=0.2 S=9.273 SD=6.695 H-S m=4:6.14  m=32:4.36  m=96:3.02
+[unbalanced_student3_s42] data+kmeans 21s
+[unbalanced_student3_s42] tau=0.05 2ls=34.09  s2ls=33.6  sd2ls=55.51  (49s)
+[unbalanced_student3_s42] tau=0.1 2ls=16.94  s2ls=16.39  sd2ls=21.47  (75s)
+[unbalanced_student3_s42] tau=0.2 2ls=8.023  s2ls=7.278  sd2ls=7.313  (101s)
+[unbalanced_student3_s42] tau=0.05 S=33.6 SD=55.51 H-S m=4:17.4  m=32:4.24  m=96:1.78
+[unbalanced_student3_s42] tau=0.1 S=16.39 SD=21.47 H-S m=4:8.36  m=32:3.01  m=96:1.38
+[unbalanced_student3_s42] tau=0.2 S=7.278 SD=7.313 H-S m=4:4.27  m=32:2.76  m=96:2.01
+[unbalanced_student3_s43] data+kmeans 21s
+[unbalanced_student3_s43] tau=0.05 2ls=98.79  s2ls=100.8  sd2ls=72.84  (48s)
+[unbalanced_student3_s43] tau=0.1 2ls=48.66  s2ls=50.81  sd2ls=31.75  (75s)
+[unbalanced_student3_s43] tau=0.2 2ls=22.84  s2ls=23.45  sd2ls=16.23  (100s)
+[unbalanced_student3_s43] tau=0.05 S=100.8 SD=72.84 H-S m=4:64.1  m=32:33.7  m=96:20.8
+[unbalanced_student3_s43] tau=0.1 S=50.81 SD=31.75 H-S m=4:34.8  m=32:22  m=96:14.7
+[unbalanced_student3_s43] tau=0.2 S=23.45 SD=16.23 H-S m=4:19  m=32:16.4  m=96:13.6
+[unbalanced_student3_s44] data+kmeans 21s
+[unbalanced_student3_s44] tau=0.05 2ls=57.12  s2ls=57.64  sd2ls=41.33  (50s)
+[unbalanced_student3_s44] tau=0.1 2ls=27.84  s2ls=28.33  sd2ls=16.51  (80s)
+[unbalanced_student3_s44] tau=0.2 2ls=12.14  s2ls=11.71  sd2ls=8.246  (108s)
+[unbalanced_student3_s44] tau=0.05 S=57.64 SD=41.33 H-S m=4:28.2  m=32:8.58  m=96:3.91
+[unbalanced_student3_s44] tau=0.1 S=28.33 SD=16.51 H-S m=4:14.7  m=32:6.46  m=96:3.14
+[unbalanced_student3_s44] tau=0.2 S=11.71 SD=8.246 H-S m=4:8.13  m=32:5.98  m=96:4.19
