@@ -1,1 +1,24 @@
 [balanced_gaussian_s42] data+kmeans 22s
+[balanced_gaussian_s42] tau=0.05 2ls=0.8475  s2ls=0.5745  sd2ls=0.6266  (58s)
+[balanced_gaussian_s42] tau=0.1 2ls=0.4228  s2ls=0.2875  sd2ls=0.03612  (96s)
+[balanced_gaussian_s42] tau=0.2 2ls=0.1512  s2ls=0.01377  sd2ls=0.01312  (135s)
+[balanced_gaussian_s43] data+kmeans 30s
+[balanced_gaussian_s43] tau=0.05 2ls=1.001  s2ls=0.6691  sd2ls=0.5294  (69s)
+[balanced_gaussian_s43] tau=0.1 2ls=0.4728  s2ls=0.3225  sd2ls=0.02895  (106s)
+[balanced_gaussian_s43] tau=0.2 2ls=0.1556  s2ls=0.01466  sd2ls=0.01172  (141s)
+[balanced_gaussian_s44] data+kmeans 25s
+[balanced_gaussian_s44] tau=0.05 2ls=0.7614  s2ls=0.5198  sd2ls=0.5075  (62s)
+[balanced_gaussian_s44] tau=0.1 2ls=0.4243  s2ls=0.2875  sd2ls=0.03696  (93s)
+[balanced_gaussian_s44] tau=0.2 2ls=0.1423  s2ls=0.01348  sd2ls=0.01005  (124s)
+[unbalanced_gaussian_s42] data+kmeans 23s
+[unbalanced_gaussian_s42] tau=0.05 2ls=0.6934  s2ls=0.6152  sd2ls=0.2446  (66s)
+[unbalanced_gaussian_s42] tau=0.1 2ls=0.2239  s2ls=0.1485  sd2ls=0.02904  (110s)
+[unbalanced_gaussian_s42] tau=0.2 2ls=0.1655  s2ls=0.005188  sd2ls=0.002342  (156s)
+[unbalanced_gaussian_s43] data+kmeans 34s
+[unbalanced_gaussian_s43] tau=0.05 2ls=0.9017  s2ls=0.7179  sd2ls=0.3643  (78s)
+[unbalanced_gaussian_s43] tau=0.1 2ls=0.3144  s2ls=0.1908  sd2ls=0.04067  (120s)
+[unbalanced_gaussian_s43] tau=0.2 2ls=0.1977  s2ls=0.006792  sd2ls=0.003094  (156s)
+[unbalanced_gaussian_s44] data+kmeans 27s
+[unbalanced_gaussian_s44] tau=0.05 2ls=0.7871  s2ls=0.7101  sd2ls=0.3907  (69s)
+[unbalanced_gaussian_s44] tau=0.1 2ls=0.2344  s2ls=0.1642  sd2ls=0.03747  (109s)
+[unbalanced_gaussian_s44] tau=0.2 2ls=0.1582  s2ls=0.005527  sd2ls=0.002716  (147s)
